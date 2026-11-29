@@ -1,4 +1,4 @@
-<h1>Hi, I'm Matthew Ethan Ho, an <a href="https://linkedin.com/in/matthew ethan ho">IT Professional</a>☺</h1>
+<h1>Hi, I'm Matthew Ethan Ho, an <a href="https://linkedin.com/in/matthew-ethan-ho-7087a3352">IT Professional</a>☺</h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
