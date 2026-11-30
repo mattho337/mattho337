@@ -18,4 +18,4 @@
 
 [twitter]: https://twitter.com/Josh
 [instagram]: https://www.instagram.com/Josh
-[linkedin]: [https://linkedin.com/in/Josh](https://www.linkedin.com/in/matthew-ethan-ho-7087a3352/)
+[linkedin]: https://www.linkedin.com/in/matthew-ethan-ho-7087a3352/
